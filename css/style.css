@@ -207,8 +207,8 @@ p { margin: 0 0 1em; max-width: 40em; }
 .layered .win--after { transform: rotate(1deg); }
 .layered-cap { margin: 0 0 18px; font-size: 16px; line-height: 1.45; }
 .layered-cap .pill { margin-right: 6px; font-size: 12px; padding: 3px 12px; vertical-align: 1px; }
-.layered-side--after .layered-cap { background: var(--sage); position: relative; padding: 6px 12px; margin-left: -12px; border-radius: 12px; }
-@media (max-width: 760px) { .layered-side--after .layered-cap { padding: 0; margin-left: 0; } }
+.layered-side--after .layered-cap { margin-left: calc(2 * (100% - 144px) / 7 + 24px + 20px); }
+@media (max-width: 760px) { .layered-side--after .layered-cap { margin-left: 0; } }
 .win { margin: 0; border: 2px solid var(--ink); border-radius: 14px; overflow: hidden; background: var(--paper); }
 .win--before { box-shadow: 6px 6px 0 rgba(31,43,29,.25); }
 .win--before img { filter: saturate(.55); }
