@@ -183,7 +183,7 @@ p { margin: 0 0 1em; max-width: 40em; }
 .shot img { width: 100%; height: auto; border-radius: 4px; border: 1px solid var(--line); }
 .shot figcaption { margin-top: 12px; font-size: 16px; line-height: 1.45; }
 .shot figcaption .label { display: block; margin-bottom: 4px; color: var(--olive); font-weight: 700; }
-.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px 32px; }
+.shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px 32px; align-items: start; }
 .shots .shot:nth-child(2n) { transform: rotate(1.2deg); }
 .impacts { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; list-style: none; padding: 0; margin: 0; }
 .impact-card { background: var(--butter); color: var(--ink); border-radius: var(--radius); padding: 28px 28px 32px; position: relative; }
