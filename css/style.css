@@ -225,6 +225,7 @@ p { margin: 0 0 1em; max-width: 40em; }
 .ba-doodle { position: absolute; pointer-events: none; user-select: none; z-index: 3; }
 .ba-doodle--squiggle { width: 170px; left: -118px; top: 45%; transform: rotate(90deg); }
 .ba-doodle--loop { width: 180px; top: 100%; left: calc(2 * (100% - 144px) / 7 + 20px); margin-top: 60px; transform: rotate(-35deg) scaleY(-1); }
+.shot .ba-doodle--side-squiggle { width: 170px; right: -100px; top: 40%; transform: rotate(90deg); border: 0; border-radius: 0; }
 @media (max-width: 760px) {
   .layered { grid-template-columns: 1fr; }
   .layered-side--before, .layered-side--after { grid-column: 1; grid-row: auto; margin-top: 0; }
