@@ -139,7 +139,7 @@ p { margin: 0 0 1em; max-width: 40em; }
 @media (max-width: 760px) { .story { grid-template-columns: 1fr; } .story .step { position: static; flex-direction: row; align-items: center; } }
 .story ul { padding-left: 1.2em; max-width: 40em; }
 .story li { margin-bottom: .5em; }
-.before-after { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 24px 0; }
+.before-after { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 24px 0; align-items: start; }
 @media (max-width: 760px) { .before-after { grid-template-columns: 1fr; } }
 .before-after .card .old { font-size: 20px; color: var(--muted); text-decoration: line-through; text-decoration-color: var(--tangerine); text-decoration-thickness: 4px; }
 .before-after .card .new { font-family: var(--display); text-transform: uppercase; font-size: 28px; line-height: 1; letter-spacing: -.01em; }
