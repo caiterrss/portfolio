@@ -202,7 +202,7 @@ p { margin: 0 0 1em; max-width: 40em; }
 /* Before and after: layered browser windows */
 .layered { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 24px; margin: 24px 0 8px; position: relative; }
 .layered-side--before { grid-column: 1 / 8; grid-row: 1; z-index: 1; }
-.layered-side--after { grid-column: 6 / 13; grid-row: 1; margin-top: clamp(56px, 8vw, 120px); z-index: 2; }
+.layered-side--after { grid-column: 6 / 13; grid-row: 1; align-self: start; margin-top: clamp(56px, 8vw, 120px); z-index: 2; }
 .layered .win--before { transform: rotate(-1.5deg); }
 .layered .win--after { transform: rotate(1deg); }
 .layered-cap { margin: 0 0 18px; font-size: 16px; line-height: 1.45; }
@@ -221,9 +221,14 @@ p { margin: 0 0 1em; max-width: 40em; }
 .win-body { position: relative; }
 .win-body img { width: 100%; height: auto; display: block; }
 .win-body .ring { position: absolute; left: -2%; top: 0; width: 90%; height: 23%; pointer-events: none; }
+.layered-side { position: relative; }
+.ba-doodle { position: absolute; pointer-events: none; user-select: none; z-index: 3; }
+.ba-doodle--squiggle { width: 170px; left: -118px; top: 45%; transform: rotate(90deg); }
+.ba-doodle--loop { width: 180px; top: 100%; left: calc(2 * (100% - 144px) / 7 - 10px); margin-top: 60px; transform: rotate(-65deg); }
 @media (max-width: 760px) {
   .layered { grid-template-columns: 1fr; }
   .layered-side--before, .layered-side--after { grid-column: 1; grid-row: auto; margin-top: 0; }
   .layered-side--before { margin-bottom: 32px; }
   .layered .win--before, .layered .win--after { transform: none; }
+  .ba-doodle { display: none; }
 }
