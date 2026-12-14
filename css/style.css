@@ -74,7 +74,7 @@ p { margin: 0 0 1em; max-width: 40em; }
 .hero .wrap { display: grid; grid-template-columns: 1.35fr 1fr; align-items: end; gap: 24px; }
 .hero h1 { position: relative; z-index: 1; }
 .hero .intro { margin-top: 32px; }
-.hero .photo { position: relative; margin-left: -12%; z-index: 2; }
+.hero .photo { position: relative; margin-left: -12%; z-index: 2; container-type: inline-size; }
 @media (max-width: 860px) { .hero .wrap { grid-template-columns: 1fr; } .hero .photo { margin: 0 auto; max-width: 380px; } }
 
 .sticker-photo { position: relative; aspect-ratio: 5 / 6; }
