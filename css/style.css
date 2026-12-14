@@ -226,10 +226,22 @@ p { margin: 0 0 1em; max-width: 40em; }
 .ba-doodle--squiggle { width: 170px; left: -118px; top: 45%; transform: rotate(90deg); }
 .ba-doodle--loop { width: 180px; top: 100%; left: calc(2 * (100% - 144px) / 7 + 20px); margin-top: 60px; transform: rotate(-35deg) scaleY(-1); }
 .shot .ba-doodle--side-squiggle { width: 170px; right: -114px; top: 40%; transform: rotate(90deg); border: 0; border-radius: 0; }
+/* Taped browser windows */
+.tapewins { columns: 2; column-gap: 40px; margin-bottom: 56px; }
+.tapewin { margin: 0 0 56px; break-inside: avoid; }
+.tapewin figcaption { font-size: 17px; font-weight: 700; line-height: 1.4; margin: 0 0 22px; }
+.tapewin-frame { position: relative; transform: rotate(-1deg); }
+.tapewins .tapewin:nth-child(2n) .tapewin-frame { transform: rotate(1deg); }
+.tapewin--wide .tapewin-frame { transform: rotate(-.5deg); }
+.tapewin-frame::before { content: ""; position: absolute; top: -16px; left: 50%; width: 110px; height: 30px; margin-left: -55px; background: url("../assets/doodles/tape.svg") center / 100% 100% no-repeat; transform: rotate(-4deg); z-index: 2; }
+.tapewin .win { box-shadow: 8px 8px 0 var(--ink); }
+.tapewin--wide { margin-bottom: 8px; }
 @media (max-width: 760px) {
   .layered { grid-template-columns: 1fr; }
   .layered-side--before, .layered-side--after { grid-column: 1; grid-row: auto; margin-top: 0; }
   .layered-side--before { margin-bottom: 32px; }
   .layered .win--before, .layered .win--after { transform: none; }
   .ba-doodle { display: none; }
+  .tapewins { columns: 1; }
+  .tapewin-frame, .tapewins .tapewin:nth-child(2n) .tapewin-frame, .tapewin--wide .tapewin-frame { transform: none; }
 }
