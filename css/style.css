@@ -230,10 +230,9 @@ p { margin: 0 0 1em; max-width: 40em; }
 .ba .shots { margin-top: 32px; }
 .shots--single { grid-template-columns: minmax(0, 640px); }
 .shots--pair { grid-template-columns: 1.5fr 1fr; }
-.layered--pair .layered-side--before { grid-column: 1 / 9; }
-.layered--pair .layered-side--after { grid-column: 2 / 13; grid-row: 2; margin-top: clamp(-90px, -6vw, -40px); }
-.layered--pair .win--before img { filter: none; }
-.layered--pair .layered-side--after .layered-cap { margin-left: calc(7 * (100% - 240px) / 11 + 7 * 24px + 24px); }
+.shots--stack { grid-template-columns: 1fr; gap: 48px; }
+.shots--stack .shot--cal { width: min(720px, 100%); }
+.shot .ba-doodle--left-squiggle { width: 170px; left: -134px; top: 40%; transform: rotate(90deg); border: 0; border-radius: 0; }
 
 @media (max-width: 760px) {
   .layered { grid-template-columns: 1fr; }
@@ -244,6 +243,4 @@ p { margin: 0 0 1em; max-width: 40em; }
 }
 @media (max-width: 760px) {
   .shots--pair { grid-template-columns: 1fr; }
-  .layered--pair .layered-side--before, .layered--pair .layered-side--after { grid-column: 1; grid-row: auto; margin-top: 0; }
-  .layered--pair .layered-side--after .layered-cap { margin-left: 0; }
 }
