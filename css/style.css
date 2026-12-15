@@ -231,7 +231,7 @@ p { margin: 0 0 1em; max-width: 40em; }
 .shots--single { grid-template-columns: minmax(0, 640px); }
 .shots--pair { grid-template-columns: 1.5fr 1fr; }
 .shots--stack { grid-template-columns: 1fr; gap: 48px; }
-.shots--stack .shot--cal { width: min(720px, 100%); }
+.shots--stack .shot--cal { width: 100%; }
 .shot .ba-doodle--left-squiggle { width: 170px; left: -134px; top: 40%; transform: rotate(90deg); border: 0; border-radius: 0; }
 
 @media (max-width: 760px) {
