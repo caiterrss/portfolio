@@ -244,3 +244,14 @@ p { margin: 0 0 1em; max-width: 40em; }
 @media (max-width: 760px) {
   .shots--pair { grid-template-columns: 1fr; }
 }
+/* Tools group with capacity planning tucked under it */
+.split { display: grid; grid-template-columns: 1.5fr 1fr; gap: 32px; align-items: start; margin-top: 32px; }
+.split .shots { margin-top: 0; grid-template-columns: 1fr; }
+.split-sub { margin-top: 88px; }
+.split-sub .shots { margin-top: 32px; }
+.split-right .shot { transform: rotate(1.2deg); }
+@media (max-width: 760px) {
+  .split { grid-template-columns: 1fr; }
+  .split-left { display: contents; }
+  .split-tools { order: 1; } .split-right { order: 2; } .split-sub { order: 3; margin-top: 56px; }
+}
