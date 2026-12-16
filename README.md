@@ -13,7 +13,7 @@ Upload a file with exactly the same name (GitHub → the `images` folder → Add
 - `images/content-governance/`: `capacity-tracker.png`, `governance-tools.png`
 
 ## Contact links
-Search for `YOUR-EMAIL@example.com` and `YOUR-LINKEDIN` in the HTML files and replace them with your own (they're in the footer of every page).
+The email (cvp201095@gmail.com) and LinkedIn links are in the contact section at the foot of every page. To change them, search the HTML files for the old address.
 
 ## Structure
 - `index.html`: home (intro, skills, projects, contact)
