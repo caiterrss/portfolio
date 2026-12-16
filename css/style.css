@@ -277,6 +277,7 @@ p { margin: 0 0 1em; max-width: 40em; }
 .fun-facts:hover { animation: fun-wiggle 1.8s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) { .fun-facts:hover { animation: none; } }
 @media (min-width: 861px) and (max-width: 1399px) {
+  .hero .photo { width: 100%; max-width: 280px; justify-self: end; margin-left: 0; }
   .fun-facts { position: relative; right: auto; top: auto; grid-column: 1; grid-row: 2; justify-self: start; margin: 8px 0 0; transform: rotate(-2deg); }
   .fun-facts::after { bottom: auto; left: auto; right: -17px; top: 40%; transform: rotate(-45deg) skew(10deg, 10deg); }
   @keyframes fun-wiggle { 0%, 100% { transform: rotate(-2deg); } 25% { transform: rotate(-.5deg); } 75% { transform: rotate(-3.5deg); } }
