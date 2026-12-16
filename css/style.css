@@ -177,6 +177,14 @@ p { margin: 0 0 1em; max-width: 40em; }
 .contact-links { display: flex; flex-wrap: wrap; gap: 12px; margin: 32px 0 56px; list-style: none; padding: 0; }
 .contact-links a { display: inline-block; border: 2px solid var(--butter); border-radius: 999px; padding: 12px 22px; font-weight: 700; text-decoration: none; }
 .contact-links a:hover { background: var(--butter); color: var(--ink); }
+.email-pill { display: inline-flex; align-items: stretch; border: 2px solid var(--butter); border-radius: 999px; overflow: hidden; }
+.contact-links .email-pill a { border: 0; border-radius: 0; }
+.copy-email { font: inherit; font-weight: 700; border: 0; border-left: 2px solid var(--butter); background: var(--butter); color: var(--ink); padding: 12px 16px; cursor: pointer; min-width: 112px; }
+.copy-email:hover { background: var(--marigold); }
+.copy-email:focus-visible, .contact-links a:focus-visible { outline: 3px solid var(--marigold); outline-offset: -5px; }
+.copy-email.is-copied { background: var(--sage); }
+@media (max-width: 420px) { .contact-links .email-pill a { padding: 12px 14px; font-size: 15px; } .copy-email { min-width: 96px; padding: 12px 10px; font-size: 15px; } }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .small { font-size: 14px; color: #C9CFB4; }
 
 /* Case-study extras */
