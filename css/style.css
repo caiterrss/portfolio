@@ -417,3 +417,8 @@ p { margin: 0 0 1em; max-width: 40em; }
 @media (max-width: 600px) { .win-shot--compact { width: 100%; } }
 
 @media (max-width: 600px) { .case-hero h1 { font-size: 9.6vw; } }
+
+.impacts--three { grid-template-columns: repeat(3, 1fr); }
+.impacts--three .impact-card:nth-child(5) { transform: rotate(-1deg); }
+.impacts--three .impact-card:nth-child(6) { transform: rotate(1deg); }
+@media (max-width: 860px) { .impacts--three { grid-template-columns: 1fr; } }
