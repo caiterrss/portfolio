@@ -415,3 +415,5 @@ p { margin: 0 0 1em; max-width: 40em; }
 
 .win-shot--compact { width: min(100%, 540px); }
 @media (max-width: 600px) { .win-shot--compact { width: 100%; } }
+
+@media (max-width: 600px) { .case-hero h1 { font-size: 9.6vw; } }
