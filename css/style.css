@@ -342,3 +342,12 @@ p { margin: 0 0 1em; max-width: 40em; }
   .folder-panel { border-radius: 24px; }
 }
 @media (prefers-reduced-motion: reduce) { .folder-tab, .folder-project, .fp-arrow { transition: none; } }
+
+/* Annotation stickers on case study screenshots */
+.annotated { position: relative; }
+.annotated img { display: block; }
+.sticker-note { position: absolute; max-width: 22%; background: var(--blush); color: var(--ink); border: 2px solid var(--ink); border-radius: 16px; padding: 8px 14px; font-weight: 700; font-size: clamp(13px, 1.6vw, 20px); line-height: 1.2; box-shadow: 4px 4px 0 var(--ink); transform: rotate(var(--r, -2deg)); z-index: 2; }
+@keyframes note-wiggle { 0%, 100% { transform: rotate(var(--r, -2deg)); } 25% { transform: rotate(calc(var(--r, -2deg) + 1.5deg)); } 75% { transform: rotate(calc(var(--r, -2deg) - 1.5deg)); } }
+.sticker-note:hover { animation: note-wiggle 1.8s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .sticker-note:hover { animation: none; } }
+@media (max-width: 600px) { .sticker-note { padding: 3px 7px; border-radius: 8px; border-width: 1.5px; box-shadow: 2px 2px 0 var(--ink); font-size: 10px; white-space: nowrap; max-width: none !important; } }
