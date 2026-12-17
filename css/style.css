@@ -398,3 +398,17 @@ p { margin: 0 0 1em; max-width: 40em; }
 .sticker-note--learning strong { display: block; font-family: var(--mono); font-size: .75em; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 4px; }
 .sticker-note--learning::before { content: ""; position: absolute; left: -13px; top: 30px; width: 20px; height: 20px; background: var(--marigold); border-left: 2px solid var(--ink); border-bottom: 2px solid var(--ink); transform: rotate(45deg) skew(8deg, 8deg); }
 @media (max-width: 600px) { .sticker-note--learning { width: 100%; } .sticker-note--learning::before { left: 24px; top: -12px; transform: rotate(135deg) skew(8deg, 8deg); } }
+
+/* Phones: smaller screenshots with the labels around the sides, overlapping a little */
+@media (max-width: 600px) {
+  .annotated--sides { display: block; position: relative; padding: 0 23%; }
+  .win-shot .annotated--sides .win { width: 100%; margin-bottom: 0; transform: none; }
+  .annotated--sides .sticker-note { position: absolute; width: 27%; font-size: 10px; line-height: 1.2; padding: 5px 7px; border-radius: 8px; border-width: 1.5px; box-shadow: 2px 2px 0 var(--ink); white-space: normal; max-width: none !important; }
+  .annotated--sides .sticker-note--left { left: 0; right: auto; }
+  .annotated--sides .sticker-note--right { right: 0; left: auto; }
+  .annotated--sides .sticker-note--learning { width: 30%; font-size: 9.5px; }
+  .annotated--sides .sticker-note--learning::before { left: -9px; top: 16px; width: 12px; height: 12px; transform: rotate(45deg) skew(8deg, 8deg); }
+  .win-stack--pair .win-shot:nth-child(1) .annotated--sides { padding: 0 0 0 30%; }
+  .win-stack--pair .win-shot:nth-child(2) .annotated--sides { padding: 0 30% 0 0; }
+  .win-stack--pair .annotated--sides .sticker-note { width: 33%; }
+}
