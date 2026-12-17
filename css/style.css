@@ -430,3 +430,5 @@ p { margin: 0 0 1em; max-width: 40em; }
 .slide-pair img { display: block; }
 .shots--single .shot:has(.slide-pair) { width: auto; }
 .shots--single:has(.slide-pair) { grid-template-columns: minmax(0, 820px); }
+
+.quote-sm--long { font-size: clamp(18px, 1.7vw, 22px); }
