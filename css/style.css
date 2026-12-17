@@ -385,3 +385,8 @@ p { margin: 0 0 1em; max-width: 40em; }
   .win-stack--pair .win-shot:nth-child(n) { grid-column: 1; grid-row: auto; margin-top: 0; }
   .win-stack--pair .win-shot:nth-child(2) .layered-cap { margin-left: 0; }
 }
+
+.pill--during { background: var(--marigold); border-color: var(--ink); }
+.win-shot .layered-cap { font-weight: 400; }
+.win-shot .layered-cap .pill { margin-right: 6px; font-size: 12px; padding: 3px 12px; vertical-align: 1px; }
+.ba + .ba { margin-top: 72px; }
