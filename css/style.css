@@ -363,3 +363,12 @@ p { margin: 0 0 1em; max-width: 40em; }
 
 .impact-card--stat p { font-family: var(--sans); text-transform: none; font-size: 18px; font-weight: 700; line-height: 1.35; letter-spacing: 0; color: var(--ink); }
 .impact-stat { display: block; font-family: var(--display); font-size: clamp(56px, 6vw, 80px); line-height: .9; letter-spacing: -.02em; color: var(--olive); margin-bottom: 10px; }
+
+/* Recruitment examples: browser windows with margin stickers */
+.win-stack { display: grid; gap: 64px; margin-top: 32px; }
+.win-shot { margin: 0; width: min(100%, calc(100% - 2 * clamp(0px, 14vw, 190px) + 40px)); justify-self: center; }
+.win-shot .layered-cap { margin: 0 0 16px; font-weight: 700; }
+.win-shot .win { transform: rotate(-.8deg); }
+.win-shot:nth-child(2n) .win { transform: rotate(.8deg); }
+.win-shot .win-body img { border: 0; border-radius: 0; }
+@media (max-width: 600px) { .win-shot { width: 100%; } .win-shot .win { transform: none; } .win-shot .annotated--sides .win { width: 100%; margin-bottom: 6px; } }
