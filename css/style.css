@@ -390,3 +390,11 @@ p { margin: 0 0 1em; max-width: 40em; }
 .win-shot .layered-cap { font-weight: 400; }
 .win-shot .layered-cap .pill { margin-right: 6px; font-size: 12px; padding: 3px 12px; vertical-align: 1px; }
 .ba + .ba { margin-top: 72px; }
+
+/* Positive annotations and learnings */
+.sticker-note--good { background: var(--olive); color: var(--butter); }
+.sticker-note--good .tick { display: inline-grid; place-items: center; width: 1.3em; height: 1.3em; margin-right: 2px; border-radius: 50%; background: var(--sage); color: var(--ink); font-size: .8em; vertical-align: 1px; }
+.sticker-note--learning { width: clamp(180px, 17vw, 250px); background: var(--marigold); color: var(--ink); font-weight: 400; line-height: 1.35; border-radius: 20px; }
+.sticker-note--learning strong { display: block; font-family: var(--mono); font-size: .75em; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 4px; }
+.sticker-note--learning::before { content: ""; position: absolute; left: -13px; top: 30px; width: 20px; height: 20px; background: var(--marigold); border-left: 2px solid var(--ink); border-bottom: 2px solid var(--ink); transform: rotate(45deg) skew(8deg, 8deg); }
+@media (max-width: 600px) { .sticker-note--learning { width: 100%; } .sticker-note--learning::before { left: 24px; top: -12px; transform: rotate(135deg) skew(8deg, 8deg); } }
