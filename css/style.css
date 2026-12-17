@@ -296,3 +296,49 @@ p { margin: 0 0 1em; max-width: 40em; }
   .fun-facts::after { bottom: auto; top: -17px; left: 50%; transform: rotate(-135deg) skew(10deg, 10deg); }
   @keyframes fun-wiggle { 0%, 100% { transform: rotate(-2deg); } 25% { transform: rotate(-.5deg); } 75% { transform: rotate(-3.5deg); } }
 }
+
+/* Explore my projects: folder tabs */
+.folders { margin-top: 8px; }
+.folder-tabs { display: flex; gap: 6px; align-items: flex-end; overflow-x: auto; padding-top: 10px; scrollbar-width: none; }
+.folder-tab { font: inherit; font-family: var(--display); text-transform: uppercase; font-size: clamp(16px, 2.1vw, 22px); letter-spacing: -.01em; color: var(--ink); border: 2px solid var(--ink); border-bottom: 0; border-radius: 18px 18px 0 0; padding: 16px clamp(12px, 1.9vw, 24px) 12px; cursor: pointer; display: flex; gap: 10px; align-items: center; flex: none; transform: translateY(8px); transition: transform .25s cubic-bezier(.3,1.5,.6,1), padding .25s; }
+.folder-tab:hover { transform: translateY(2px); }
+.folder-tab[aria-selected="true"] { transform: none; padding-bottom: 20px; }
+.folder-tab:focus-visible { outline: 3px solid var(--marigold); outline-offset: 3px; }
+.folder-count { font-family: var(--mono); font-size: 12px; border: 2px solid currentColor; border-radius: 999px; padding: 1px 8px; }
+.folder--sage { background: var(--sage); color: var(--ink); }
+.folder--butter { background: var(--butter); color: var(--ink); }
+.folder--ink { background: var(--ink); color: var(--butter); }
+.folder-tab.folder--ink { border-color: var(--butter); color: var(--butter); }
+.folder--blush { background: var(--blush); color: var(--ink); }
+.folder-panel { border: 2px solid var(--ink); border-radius: 0 24px 24px 24px; padding: clamp(24px, 4vw, 44px); display: grid; grid-template-columns: 1fr 1.4fr; gap: 40px; box-shadow: 10px 10px 0 var(--ink); position: relative; z-index: 1; }
+.folders:not(.is-ready) .folder-panel + .folder-panel { margin-top: 24px; border-radius: 24px; }
+.folder-panel.folder--ink { border-color: var(--butter); }
+.folder-panel p { color: inherit; }
+.folder-panel .folder-big { font-family: var(--display); text-transform: uppercase; font-size: clamp(48px, 6vw, 76px); line-height: .86; letter-spacing: -.02em; color: var(--olive); margin: 0 0 16px; }
+.folder-panel.folder--ink .folder-big { color: var(--sage); }
+.folder-intro p:last-child { font-size: 18px; margin: 0; }
+.folder-projects { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; align-content: start; }
+.folder-project { display: grid; grid-template-columns: 1fr auto; gap: 4px 16px; align-items: center; background: var(--paper); color: var(--ink); border: 2px solid var(--ink); border-radius: 16px; padding: 18px 22px; text-decoration: none; transition: transform .2s ease, box-shadow .2s ease; }
+.folder-project:hover, .folder-project:focus-visible { transform: translate(-2px, -3px) rotate(-.4deg); box-shadow: 6px 6px 0 var(--ink); color: var(--ink); }
+.section--olive .folder-project, .section--olive .folder-project:hover { color: var(--ink); }
+.fp-title { font-weight: 700; font-size: 19px; line-height: 1.3; }
+.fp-desc { grid-column: 1; color: var(--muted); font-size: 15px; }
+.fp-arrow { grid-row: 1 / 3; grid-column: 2; font-size: 24px; font-weight: 700; transition: transform .2s; }
+.folder-project:hover .fp-arrow { transform: translateX(4px); }
+.folder-panel[hidden] { display: none; }
+@media (max-width: 760px) {
+  .folder-tabs { gap: 4px; }
+  .folder-tab { font-size: clamp(11px, 3.4vw, 16px); padding: 11px clamp(7px, 2.4vw, 14px) 9px; }
+  .folder-tab[aria-selected="true"] { padding-bottom: 16px; }
+  .folder-count { display: none; }
+  .folder-panel { grid-template-columns: 1fr; gap: 20px; border-radius: 0 0 24px 24px; box-shadow: 6px 6px 0 var(--ink); }
+}
+@media (max-width: 600px) {
+  .folder-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; overflow: visible; padding-top: 0; margin-bottom: 14px; }
+  .folder-tab { font-size: 15px; justify-content: center; border-bottom: 2px solid var(--ink); border-radius: 14px; padding: 12px 10px; transform: none; }
+  .folder-tab.folder--ink { border-bottom-color: var(--butter); }
+  .folder-tab:hover { transform: none; }
+  .folder-tab[aria-selected="true"] { padding-bottom: 12px; transform: translate(-2px, -2px); box-shadow: 4px 4px 0 var(--ink); }
+  .folder-panel { border-radius: 24px; }
+}
+@media (prefers-reduced-motion: reduce) { .folder-tab, .folder-project, .fp-arrow { transition: none; } }
