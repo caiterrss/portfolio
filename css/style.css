@@ -412,3 +412,6 @@ p { margin: 0 0 1em; max-width: 40em; }
   .win-stack--pair .win-shot:nth-child(2) .annotated--sides { padding: 0 30% 0 0; }
   .win-stack--pair .annotated--sides .sticker-note { width: 33%; }
 }
+
+.win-shot--compact { width: min(100%, 540px); }
+@media (max-width: 600px) { .win-shot--compact { width: 100%; } }
