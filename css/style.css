@@ -432,3 +432,6 @@ p { margin: 0 0 1em; max-width: 40em; }
 .shots--single:has(.slide-pair) { grid-template-columns: minmax(0, 820px); }
 
 .quote-sm--long { font-size: clamp(18px, 1.7vw, 22px); }
+
+.impacts--two { grid-template-columns: repeat(2, minmax(0, 340px)); justify-content: center; }
+@media (max-width: 760px) { .impacts--two { grid-template-columns: 1fr; } }
