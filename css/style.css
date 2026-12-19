@@ -437,3 +437,8 @@ p { margin: 0 0 1em; max-width: 40em; }
 @media (max-width: 760px) { .impacts--two { grid-template-columns: 1fr; } }
 
 .impact-stat[style*="nowrap"] { font-size: clamp(40px, 4.4vw, 64px); }
+
+/* Learnings bubble anchored to the hardcoded call to action slice */
+.sticker-note--learning-cta { top: auto !important; bottom: 0; }
+.sticker-note--learning-cta::before { top: auto; bottom: 77px; }
+@media (max-width: 600px) { .sticker-note--learning-cta::before { top: auto; bottom: 28px; left: -9px; transform: rotate(45deg) skew(8deg, 8deg); } }
