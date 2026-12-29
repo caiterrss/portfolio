@@ -442,3 +442,11 @@ p { margin: 0 0 1em; max-width: 40em; }
 .sticker-note--learning-cta { top: auto !important; bottom: 0; }
 .sticker-note--learning-cta::before { top: auto; bottom: 77px; }
 @media (max-width: 600px) { .sticker-note--learning-cta::before { top: auto; bottom: 28px; left: -9px; transform: rotate(45deg) skew(8deg, 8deg); } }
+
+/* Services: term and description rows */
+.criteria-intro { margin-bottom: clamp(32px, 5vw, 56px); }
+.criteria { margin: 0; border-top: 2px solid var(--ink); }
+.criteria > div { display: grid; grid-template-columns: minmax(150px, 1fr) 2.4fr; gap: 4px 32px; padding: 20px 0; border-bottom: 2px solid var(--ink); }
+.criteria dt { font-weight: 700; font-size: 20px; line-height: 1.4; }
+.criteria dd { margin: 0; max-width: 40em; }
+@media (max-width: 600px) { .criteria > div { grid-template-columns: 1fr; } }
